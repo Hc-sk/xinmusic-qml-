@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/music.png</file>
+        <file>icon/next.png</file>
+        <file>icon/order.png</file>
+        <file>icon/prev.png</file>
+        <file>icon/random.png</file>
+        <file>image/【哲风壁纸】AI-AI风景.png</file>
+        <file>image/【哲风壁纸】宫崎骏-拿相机的女孩.png</file>
+        <file>image/【哲风壁纸】人类世界-动画场景.png</file>
+        <file>image/【哲风壁纸】人类世界冒险-希望之门.png</file>
+        <file>image/【哲风壁纸】乡村-晴空-田野.png</file>
+        <file>icon/circle.png</file>
+        <file>icon/play.png</file>
+        <file>icon/stop.png</file>
+        <file>icon/switchbk.png</file>
+    </qresource>
+</RCC>
